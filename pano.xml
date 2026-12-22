@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<panorama id="node1">
+  <input leveltilesize="510" levelbias="0.400" height="2607" levelingroll="0" leveltileurl="tiles/Enscape_2026-12-22-10-33-45_cube/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbiashidpi="0.400" width="2607" overlap="1">
+    <level height="2607" predecode="0" preload="0" width="2607"/>
+    <level height="1303" predecode="0" preload="0" width="1303"/>
+    <level height="651" predecode="0" preload="0" width="651"/>
+    <level height="325" predecode="1" preload="1" width="325"/>
+    <preview color="0x808080" strip="1"/>
+  </input>
+  <view pannorth="0" fovmode="0">
+    <start fov="70" tilt="0" pan="0"/>
+    <min fov="5" tilt="-90" pan="0"/>
+    <max fov="120" tilt="90" pan="360"/>
+  </view>
+  <userdata tags="Desktop" info="" longitude="" author="" datetime="" latitude="" description="" copyright="" comment="" title="" source=""/>
+  <hotspots height="20" wordwrap="1" width="180">
+    <label height="20" bordercolor="0x000000" enabled="1" background="1" textcolor="0x000000" textalpha="1" border="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" width="180" borderalpha="1" backgroundalpha="1"/>
+    <polystyle bordercolor="0x0000ff" handcursor="1" backgroundcolor="0x0000ff" mode="0" borderalpha="1" backgroundalpha="0.2509803921568627"/>
+  </hotspots>
+  <media/>
+  <transition zoomin="0" enabled="0" zoomfov="20" zoomspeed="2" type="crossdissolve" softedge="0" zoomoutpause="1" blendcolor="0x000000" zoomout="0" blendtime="1"/>
+  <control simulatemass="1" lockedwheel="0" lockedkeyboard="0" invertwheel="0" contextfullscreen="0" speedwheel="1" lockedkeyboardzoom="0" sensitivity="8" hideabout="0" dblclickfullscreen="0" invertcontrol="1" lockedmouse="0"/>
+</panorama>
